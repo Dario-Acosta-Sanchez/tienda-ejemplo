@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="700" viewBox="0 0 960 700" role="img" aria-labelledby="t d">
+<title id="t">Aquí iría tu foto</title><desc id="d">Bolsa azul tinta sobre un pedestal en un estudio de formas geométricas.</desc>
+<defs>
+  <linearGradient id="wall" x2=".95" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f0f3ff"/><stop offset=".54" stop-color="#dce6fa"/><stop offset="1" stop-color="#adbee1"/></linearGradient>
+  <linearGradient id="sun" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f7f9ff"/><stop offset=".73" stop-color="#e0e8fa"/><stop offset="1" stop-color="#ccd9f1"/></linearGradient>
+  <linearGradient id="floor" x2="1" y2="1"><stop stop-color="#dae5f7"/><stop offset="1" stop-color="#a1b7df"/></linearGradient>
+  <linearGradient id="front" x1="0" y1=".1" x2="1" y2=".85"><stop stop-color="#5275df"/><stop offset=".4" stop-color="#365dd1"/><stop offset="1" stop-color="#284ab0"/></linearGradient>
+  <linearGradient id="side" x1="0" x2="1" y2=".45"><stop stop-color="#142d7c"/><stop offset="1" stop-color="#365abf"/></linearGradient>
+  <linearGradient id="stand" x2=".9" y2="1"><stop stop-color="#a8bfe8"/><stop offset=".59" stop-color="#c5d5ef"/><stop offset="1" stop-color="#b6cae9"/></linearGradient>
+  <filter id="blur" x="-.3" y="-.45" width="1.6" height="2"><feGaussianBlur stdDeviation="11"/></filter>
+  <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx=".8" cy="1" r=".55" fill="#192c69" opacity=".14"/><circle cx="3.1" cy="3" r=".45" fill="white" opacity=".6"/></pattern>
+</defs>
+<path fill="url(#wall)" d="M0 0h960v700H0z"/>
+<circle cx="754" cy="126" r="189" fill="url(#sun)"/>
+<path fill="url(#floor)" d="m0 468 960-83v315H0z"/>
+<path fill="#94aada" d="m-79 445 149-14 186 45-151 25z"/><path fill="#b5c8e9" d="m-79 445 184 56v87l-184-54z"/><path fill="#a2b9df" d="m105 501 151-25v87l-151 25z"/>
+<path fill="#9ab0d9" d="m768 357 171-15 148 39-163 23z"/><path fill="#bbcee9" d="m768 357 156 47v100l-156-41z"/><path fill="#a9bfe3" d="m924 404 163-23v101l-163 22z"/>
+<path fill="#596f9f" opacity=".24" filter="url(#blur)" d="m98 584 574-86 265 63-577 111z"/>
+<path fill="#dbe5f6" d="m101 524 531-78 229 57-530 95z"/>
+<path fill="url(#stand)" d="m101 524 230 74v65l-230-75z"/><path fill="#a2b8df" d="m331 598 530-95v67l-530 93z"/>
+<path fill="#667fab" opacity=".55" filter="url(#blur)" d="m274 523 263-47 169 26-273 50z"/>
+<!-- El volumen de la bolsa se construye con los pliegues de papel y las dos asas. -->
+<path d="M470 272c-3-50-1-112 33-121 26-7 52 24 61 85" fill="none" stroke="#293d83" stroke-width="9" stroke-linecap="round"/>
+<path fill="#202f73" d="m341 243 224-38 49 15-225 46z"/>
+<path fill="url(#side)" d="m558 227 56-7 22 266-63 35z"/>
+<path fill="#1e3d99" d="m592 236-4 230 48 20-42-31z"/>
+<path fill="url(#front)" d="m341 243 217-38 15 316-258 42z"/>
+<path fill="#7892e8" d="m341 243 217-38 .2 3-217 38z"/>
+<path fill="#6986de" opacity=".5" d="m341 243 3 2-23 310-6 8z"/>
+<path d="m315 563 258-42-14-6-227 38z" fill="#3153b5"/>
+<g transform="matrix(.98 -.158 .02 1 381 261)">
+  <circle cx="8" cy="2" r="6.3" fill="#203b93"/><circle cx="119" cy="2" r="6.3" fill="#203b93"/>
+  <path d="M8 2c5-46-1-113 51-113 44 0 53 60 60 113" stroke="#172c6a" stroke-width="11" fill="none" stroke-linecap="round"/>
+  <path d="M6-1c7-49 1-111 53-112 42 0 52 62 58 112" stroke="#536ba4" stroke-width="2.3" fill="none" stroke-linecap="round"/>
+</g>
+<g fill="#f3f5ff" transform="matrix(1 -.16 0 1 444 405)" text-anchor="middle" font-family="Arial, Helvetica, sans-serif"><text font-size="32" font-weight="700" letter-spacing="-2">Tu tienda</text><path d="M-21 13h42" stroke="#eef3ff" stroke-width="2"/></g>
+<path fill="url(#grain)" d="M0 0h960v700H0z" opacity=".4"/>
+<g transform="translate(40 650)" fill="#33496b"><path d="M0 0h18v14H0zM2 12l5-6 4 4 2-2 3 4" fill="none" stroke="#33496b" stroke-width="1.6" stroke-linejoin="round"/><circle cx="13.5" cy="4" r="1.4"/><text x="29" y="12.5" font-family="Arial, sans-serif" font-size="16">Aquí iría tu foto</text></g>
+</svg>

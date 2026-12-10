@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="t d">
+<title id="t">Bolso</title><desc id="d">Aquí iría la foto del producto</desc>
+<defs><linearGradient id="studio" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#e8ede7"/><stop offset="1" stop-color="#d2ded0"/></linearGradient><linearGradient id="object" x1="0" y1=".1" x2=".9" y2="1"><stop stop-color="#e6ecdf"/><stop offset=".58" stop-color="#e8ede7"/><stop offset="1" stop-color="#a2b59f"/></linearGradient><filter id="blur" x="-.3" y="-.9" width="1.6" height="2.8"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect width="800" height="800" fill="url(#studio)"/>
+<ellipse cx="409" cy="584" rx="160" ry="16" fill="#a2b59f" opacity=".72" filter="url(#blur)"/>
+<g fill="none" stroke="#566c59" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M348 325v-58q0-67 58-67t59 67v57" stroke-width="12"/>
+<path d="m272 307 234-15 32 26 18 204-36 24-267-4z" fill="url(#object)"/>
+<path d="m506 292 14 254 36-24-18-204z" fill="#b9c9b9"/>
+<path d="m538 318-15 12 16 179 17 13M268 330l239-14" stroke-width="4"/>
+<path d="M325 332v-68q0-70 58-74 61-4 64 66l3 68" stroke-width="13"/>
+<path d="M325 330v-66q0-69 58-73 61-4 64 65l3 66" stroke="#d7e2d4" stroke-width="5"/>
+<path d="m350 394 87-4 3 62q-41 23-86 5z" stroke-width="3.5"/></g>
+<text x="400" y="723" text-anchor="middle" fill="#49525c" font-family="Arial, Helvetica, sans-serif" font-size="24">Aquí iría la foto del producto</text>
+</svg>

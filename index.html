@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#244bba">
+  <meta name="description" content="Demo de tienda online de PuntoZero. Explora el catálogo, elige tus variantes y prepara tu pedido por WhatsApp.">
+  <title>Tu tienda · Demo de tienda online de PuntoZero</title>
+  <script>document.documentElement.classList.add(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'no-intro' : 'intro-on');</script>
+  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <!-- Iconos compartidos por los controles de la tienda. -->
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z M8.5 9V6a3.5 3.5 0 0 1 7 0v3"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+    <symbol id="i-sort" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 12-7 12S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2"/></symbol>
+  </svg>
+  <div id="intro" aria-hidden="true">
+    <svg viewBox="0 0 64 64"><path pathLength="1" d="M12 22h40l3 34H9l3-34Zm10 3V16a10 10 0 0 1 20 0v9"/></svg>
+    <div class="intro-name"><span>T</span><span>u</span> <span>t</span><span>i</span><span>e</span><span>n</span><span>d</span><span>a</span></div>
+    <small>Demo · PuntoZero</small>
+  </div>
+  <a class="skip" href="#catalogo">Saltar al catálogo</a>
+  <div class="notice">Demo de PuntoZero · nombres, precios y contacto de ejemplo</div>
+  <header class="mast">
+    <div class="wrap header-inner">
+      <a class="brand" href="#inicio"><img src="./img/logo.svg" alt="Tu tienda"></a>
+      <nav id="nav" aria-label="Navegación principal"><a href="#catalogo">Catálogo</a><a href="#comprar">Cómo comprar</a><a href="#nosotros">Sobre nosotros</a><a href="#contacto">Contacto</a></nav>
+      <button id="cartButton" class="cart-button" aria-haspopup="dialog"><svg class="ico"><use href="#i-bag"/></svg><span>Carrito</span><b id="cartCount">0</b></button>
+      <button id="menuButton" class="menu-button" aria-label="Menú de navegación" aria-controls="nav" aria-expanded="false"><svg class="ico"><use href="#i-menu"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><i></i>Aquí iría el eslogan</p>
+        <h1>Aquí iría el <br>nombre de <br><em>tu tienda</em></h1>
+        <p class="lead">Aquí iría una frase que presente tu tienda…</p>
+        <div class="actions"><a class="btn primary" href="#catalogo">Ver catálogo <svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn secondary" href="#comprar">Cómo comprar</a></div>
+      </div>
+      <img class="hero-art" src="./img/hero.svg" alt="Ilustración de una bolsa de compra azul sobre un pedestal" fetchpriority="high">
+    </section>
+    <section class="wrap catalog" id="catalogo">
+      <div class="catalog-heading"><h2>Catálogo<span class="period">.</span></h2><label class="search"><svg class="ico"><use href="#i-search"/></svg><input id="search" type="search" placeholder="Buscar un producto…" aria-label="Buscar un producto"></label></div>
+      <div class="filters"><div id="categories" aria-label="Filtrar por categoría" role="group"></div><label class="order"><svg class="ico"><use href="#i-sort"/></svg><select id="sort" aria-label="Ordenar productos"><option value="relevancia">Relevancia</option><option value="asc">Precio ascendente</option><option value="desc">Precio descendente</option></select></label></div>
+      <p id="results" aria-live="polite"></p>
+      <div id="grid"></div>
+      <p id="empty" hidden>No hemos encontrado ese producto. <a href="#contacto">Aquí iría un enlace para preguntarnos</a></p>
+      <button id="more" class="btn secondary" hidden>Ver más productos</button>
+    </section>
+    <aside class="wrap promo reveal"><img src="./img/banda.svg" alt="" loading="lazy"><div><h2>Aquí iría una promoción o novedad destacada</h2><a class="btn secondary" href="#catalogo">Ver catálogo <svg class="ico"><use href="#i-arrow"/></svg></a></div></aside>
+    <section class="wrap section reveal" id="comprar"><h2>Cómo comprar<span class="period">.</span></h2><ol class="steps"><li><h3>Elige</h3><p>Explora el catálogo, elige tus variantes y añade tus productos al carrito.</p></li><li><h3>Envía tu pedido</h3><p>Revisa el total y comparte tu pedido con la tienda por WhatsApp.</p></li><li><h3>Recíbelo</h3><p>Confirma los detalles de entrega con la tienda y recibe tu pedido.</p></li></ol></section>
+    <section class="wrap about reveal" id="nosotros"><img src="./img/nosotros.svg" loading="lazy" alt="Composición abstracta de la tienda"><div><h2>Sobre nosotros<span class="period">.</span></h2><p>Aquí iría la historia de tu tienda…</p></div></section>
+    <section class="wrap section reveal" id="envios"><h2>Envíos y devoluciones<span class="period">.</span></h2><div class="info-grid"><article><h3>Plazos de envío</h3><p>Aquí iría el plazo estimado de entrega.</p></article><article><h3>Gastos de envío</h3><p>Aquí iría el coste del envío según el destino.</p></article><article><h3>Devoluciones</h3><p>Aquí iría la información para solicitar una devolución.</p></article><article><h3>Pago</h3><p>Aquí irían los métodos de pago disponibles.</p></article></div></section>
+    <section class="contact reveal" id="contacto"><div class="wrap contact-inner"><div><p class="eyebrow"><i></i>Contacto</p><h2>Visítanos<span class="period">.</span></h2><address>Aquí iría tu dirección<br>XXX XXX XXX · <a href="mailto:hola@tutienda.es">hola@tutienda.es</a></address><p>Lunes a viernes · XX:XX → XX:XX<br>Sábados · XX:XX → XX:XX</p><a id="waContact" class="btn primary" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp <svg class="ico"><use href="#i-arrow"/></svg></a></div><div class="map"><svg class="ico"><use href="#i-pin"/></svg><span>Aquí iría el mapa</span></div></div></section>
+  </main>
+  <footer class="wrap"><div class="footer-top"><a class="brand" href="#inicio"><img src="./img/logo.svg" alt="Tu tienda"></a><nav aria-label="Enlaces de sección"><a href="#catalogo">Catálogo</a><a href="#comprar">Cómo comprar</a><a href="#nosotros">Sobre nosotros</a><a href="#envios">Envíos y devoluciones</a><a href="#contacto">Contacto</a></nav></div><div class="footer-bottom"><p>© 2026 Tu tienda · Web de ejemplo hecha por <a href="https://puntozerosl.es">PuntoZero</a></p><nav aria-label="Enlaces legales de ejemplo"><a href="#">Aviso legal</a><a href="#">Privacidad</a><a href="#">Cookies</a></nav></div></footer>
+  <!-- Los diálogos nativos gestionan el foco y permiten cerrar con Escape. -->
+  <dialog id="productDialog" aria-labelledby="detailTitle"><button class="close" data-close aria-label="Cerrar ficha">×</button><div id="productContent"></div></dialog>
+  <dialog id="cartDialog" aria-labelledby="cartTitle"><div class="dialog-head"><h2 id="cartTitle">Tu carrito</h2><button class="close" data-close aria-label="Cerrar carrito">×</button></div><ul id="cartItems"></ul><div class="cart-foot"><p class="cart-total">Total <strong id="cartTotal"></strong></p><a id="checkout" class="btn primary" target="_blank" rel="noopener noreferrer">Enviar pedido por WhatsApp</a><p>No se paga nada en la web</p></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

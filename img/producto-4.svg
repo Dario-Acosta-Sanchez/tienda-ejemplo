@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="800" viewBox="0 0 800 800" role="img" aria-labelledby="t d">
+<title id="t">Caja de regalo</title><desc id="d">Aquí iría la foto del producto</desc>
+<defs><linearGradient id="studio" x1="0" y1="0" x2=".95" y2="1"><stop stop-color="#ece7ef"/><stop offset="1" stop-color="#dad3e5"/></linearGradient><linearGradient id="object" x1="0" y1=".1" x2=".9" y2="1"><stop stop-color="#eee7f5"/><stop offset=".58" stop-color="#ece7ef"/><stop offset="1" stop-color="#baabc7"/></linearGradient><filter id="blur" x="-.3" y="-.9" width="1.6" height="2.8"><feGaussianBlur stdDeviation="9"/></filter></defs>
+<rect width="800" height="800" fill="url(#studio)"/>
+<ellipse cx="409" cy="584" rx="160" ry="16" fill="#baabc7" opacity=".72" filter="url(#blur)"/>
+<g fill="none" stroke="#706079" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="m261 341 139-65 145 59v155l-141 63-143-60z" fill="url(#object)"/>
+<path d="m404 401 141-66v155l-141 63z" fill="#c8bcd7"/>
+<path d="m246 312 153-71 161 66-156 74z" fill="#e8e0f0"/>
+<path d="m246 312 158 69v36l-158-69z" fill="#e0d6ea"/>
+<path d="m404 381 156-74v35l-156 75z" fill="#cbbfd9"/>
+<path d="m306 285 156 68 31-15-155-67zm26 64 147-77-27-10-149 74z" fill="#c2b2d1" stroke-width="3"/>
+<path d="m303 336 29 13v175l-29-13zm159 17 31-15v175l-31 13z" fill="#bcaacb" stroke-width="3"/>
+<path d="M401 288q-105-4-94-50 13-38 49-9 29 20 45 59zm0 0q1-61 34-80 32-16 42 12 5 31-76 68z" fill="#e5daed"/></g>
+<text x="400" y="723" text-anchor="middle" fill="#49525c" font-family="Arial, Helvetica, sans-serif" font-size="24">Aquí iría la foto del producto</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="620" viewBox="0 0 820 620" role="img" aria-label="Aquí iría tu foto">
+<defs><linearGradient id="wall" x2="1" y2="1"><stop stop-color="#f1f3eb"/><stop offset="1" stop-color="#c1d1c7"/></linearGradient><linearGradient id="pot" x2="1" y2=".25"><stop stop-color="#dce4dc"/><stop offset=".45" stop-color="#f1f4ec"/><stop offset="1" stop-color="#b8c6ba"/></linearGradient><linearGradient id="panel" x2=".8" y2="1"><stop stop-color="#eef3fb"/><stop offset="1" stop-color="#a3b8d2"/></linearGradient></defs>
+<rect width="820" height="620" fill="url(#wall)"/>
+<path d="m0 404 820-77v293H0z" fill="#cedbd0"/>
+<path d="m116 436 387-56 183 48-385 65z" fill="#a5b8ab"/><path d="m124 423 370-54 183 44-372 64z" fill="#f3f5ec"/><path d="m124 423 181 54v54l-181-60z" fill="#c2cfc0"/><path d="m305 477 372-64v53l-372 65z" fill="#afc1b2"/>
+<path d="m350 193 204-31 6 236-210 37z" fill="#8ca29f"/><path d="m362 204 181-28 4 210-186 33z" fill="url(#panel)"/><circle cx="461" cy="260" r="48" fill="#edf1ed"/><path d="m361 386 185-126 1 126-186 33z" fill="#83999e"/>
+<path d="M222 348q0-17 20-30 20-11 20-34v-27l45-5v31q0 17 21 29 20 13 20 32v61q-4 27-61 32-60 5-65-22z" fill="url(#pot)"/><ellipse cx="284" cy="254" rx="23" ry="6" fill="#a9b8ac"/><path d="M283 254q1-52-30-90m30 88q8-75 40-114" fill="none" stroke="#698377" stroke-width="4"/>
+<path d="M275 210q-55-1-63-42 44-2 63 42zm23-24q-13-42 15-80 19 45-15 80zm9-16q37-39 65-32-14 40-65 32z" fill="#899e8e"/>
+<text x="35" y="575" fill="#354a41" font-family="Arial, sans-serif" font-size="18">Aquí iría tu foto</text></svg>

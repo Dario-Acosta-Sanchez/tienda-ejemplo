@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 520" width="1600" height="520" role="img" aria-label="Aquí iría tu foto">
+<defs><linearGradient id="w" x2=".95" y2="1"><stop stop-color="#dfe8ff"/><stop offset="1" stop-color="#a9bfe6"/></linearGradient><linearGradient id="b" x2="1" y2=".8"><stop stop-color="#6c8ce2"/><stop offset="1" stop-color="#3857ae"/></linearGradient><linearGradient id="c" x2=".6" y2="1"><stop stop-color="#f8faff"/><stop offset="1" stop-color="#b5c8e9"/></linearGradient></defs>
+<rect width="1600" height="520" fill="url(#w)"/>
+<circle cx="1256" cy="48" r="217" fill="#e8edfb"/>
+<path d="m0 382 1600-133v271H0z" fill="#becfe8"/>
+<path d="m415 428 692-95 259 56-704 103z" fill="#9db3d8"/>
+<path d="m556 381 440-61 224 54-447 67z" fill="#eaf0fc"/><path d="m556 381 217 60v49l-217-67z" fill="#adbfe0"/><path d="m773 441 447-67v48l-447 68z" fill="#93aacf"/>
+<path d="m888 262 162-28 78 22-161 31z" fill="#8da7e9"/><path d="m888 262 79 25v94l-79-27z" fill="#3152a9"/><path d="m967 287 161-31v94l-161 31z" fill="url(#b)"/>
+<path d="M681 334v-74c0-59 155-80 155-24v81c0 52-155 73-155 17z" fill="url(#c)"/><ellipse cx="758" cy="250" rx="78" ry="28" transform="rotate(-8 758 250)" fill="#eef3fc"/>
+<text x="44" y="471" fill="#344863" font-family="Arial, sans-serif" font-size="20">Aquí iría tu foto</text></svg>
