@@ -90,7 +90,7 @@ function card(p) {
   </article>`;
 }
 
-// En relevancia, cada fila ofrece una muestra de las distintas categorías.
+// En relevancia, los productos se ordenan por id ascendente.
 function renderCatalog() {
   const query = normalize(byId('search').value);
   const products = PRODUCTS.filter(p => (category < 0 || p.category === category) &&
@@ -101,7 +101,7 @@ function renderCatalog() {
       const difference = price(a, selections.get(a.id)) - price(b, selections.get(b.id));
       return difference * (order === 'asc' ? 1 : -1) || a.id - b.id;
     }
-    return ((a.id - 1) % 9) - ((b.id - 1) % 9) || a.id - b.id;
+    return a.id - b.id;
   });
   const visible = query ? products : products.slice(0, limit);
   byId('grid').innerHTML = visible.map(card).join('');
